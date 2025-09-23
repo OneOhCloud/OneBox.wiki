@@ -34,7 +34,8 @@
 
 3. 打开 **BRT** 开关后返回到主页点击 **启动** 即可
 
-<img width="320" height="570" alt="image" src="https://github.com/user-attachments/assets/a602fadc-6151-4745-ac1a-ec058555ac24" />
+<img width="320" height="570" alt="image" src="https://github.com/user-attachments/assets/70efdd50-1b65-4936-9057-604f4b819ffc" />
+
 <img width="320" height="570" alt="image" src="https://github.com/user-attachments/assets/ccf93c9d-6c1a-499d-83e4-1d3f17b5e231" />
 
 4. 点击 **设置** ，其中 **局域网连接** 下方红色方框的 IP 地址应为此设备的局域网IP地址，使其作为网关。
