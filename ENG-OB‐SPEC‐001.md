@@ -1,4 +1,3 @@
-
 # OneBox Standard Behavior Specification
 
 **Document Number:** OB-SPEC-001
@@ -194,12 +193,12 @@ SFM/1.3.6 (macos aarch64 26.3.1; sing-box 1.13.0; language zh-Hans-CN)
 
 | Identifier | Platform | Description |
 |------------|----------|-------------|
-| `SFI` | iOS (iPhone / iPad) | Official sing-box iOS client; OneBoxM iOS client uses the same identifier |
-| `SFM` | macOS (MacBook / iMac) | Official sing-box macOS client; OneBox macOS client uses the same identifier |
-| `SFA` | Android (Phone / Tablet) | Official sing-box Android client; OneBoxM Android client uses the same identifier |
-| `SFT` | Apple TV | Official sing-box Apple TV client; no corresponding OneBox(M) implementation currently exists |
-| `SFW` | Windows | sing-box Windows client; additionally supported by OneBox |
-| `SFL` | Linux | sing-box Linux client; additionally supported by OneBox |
+| `SFI` | iOS (iPhone / iPad) | Used by both the official sing-box iOS client and the OneBoxM iOS client |
+| `SFM` | macOS (MacBook / iMac) | Used by both the official sing-box macOS client and the OneBox macOS client |
+| `SFA` | Android (Phone / Tablet) | Used by both the official sing-box Android client and the OneBoxM Android client |
+| `SFT` | Apple TV | Reserved for the official sing-box Apple TV client; no OneBox(M) version currently available |
+| `SFW` | Windows | Dedicated to Windows clients; not provided by the official sing-box, but supported by the OneBox client implementation |
+| `SFL` | Linux | Dedicated to Linux clients; not provided by the official sing-box, but supported by the OneBox client implementation |
 
 ---
 
