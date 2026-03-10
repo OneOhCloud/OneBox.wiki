@@ -128,7 +128,7 @@ tun-rules-url: https://cdn.jsdelivr.net/gh/OneOhCloud/conf-template@dev/conf/{Si
 
 - 该字段的值**必须**以 `https://` 为前缀。
 - 服务端**必须**根据客户端请求 UA 中的 `SingBoxVersion` 字段，提供与该内核版本相匹配的规则配置模版文件。
-- 该链接**无需（NOT REQUIRED）**支持 `HEAD` 请求。
+- 该链接**无需**支持 `HEAD` 请求。
 
 ---
 
@@ -184,7 +184,7 @@ SFM/1.3.6 (macos aarch64 26.3.1; sing-box 1.13.0; language zh-Hans-CN)
 | `OS` | 字符串 | 必填 | 操作系统标识，如 `ios`、`macos`、`android`、`windows`、`linux` |
 | `Architecture` | 字符串 | 必填 | 处理器架构标识，如 `arm64e`、`aarch64`、`x86_64` |
 | `OSVersion` | 字符串 | 必填 | 操作系统版本号，如 `26.3.1` |
-| `SingBoxVersion` | 语义化版本号 | **必填（关键）** | sing-box 内核版本号，如 `1.13.0`。服务端**必须**依据此版本提供对应的远程配置文件 |
+| `SingBoxVersion` | 语义化版本号 | **必填** | sing-box 内核版本号，如 `1.13.0`。服务端**必须**依据此版本提供对应的远程配置文件 |
 | `Language` | BCP 47 语言标签 | 必填 | 客户端界面语言，如 `zh-Hans-CN` |
 
 ---
@@ -193,18 +193,9 @@ SFM/1.3.6 (macos aarch64 26.3.1; sing-box 1.13.0; language zh-Hans-CN)
 
 | 标识符 | 平台 | 说明 |
 |--------|------|------|
-| `SFI` | iOS（iPhone / iPad） | sing-box 官方 iOS 客户端；OneBoxM iOS 客户端采用相同标识符 |
-| `SFM` | macOS（MacBook / iMac） | sing-box 官方 macOS 客户端；OneBox macOS 客户端采用相同标识符 |
-| `SFA` | Android（手机 / 平板） | sing-box 官方 Android 客户端；OneBoxM Android 客户端采用相同标识符 |
-| `SFT` | Apple TV | sing-box 官方 Apple TV 客户端；当前无对应 OneBox(M) 实现 |
-| `SFW` | Windows | sing-box Windows 客户端；由 OneBox 扩展支持 |
-| `SFL` | Linux | sing-box Linux 客户端；由 OneBox 扩展支持 |
-
----
-
-## 附录 A：规范性参考文件
-
-- **[RFC 2119]** Bradner, S., "Key words for use in RFCs to Indicate Requirement Levels", BCP 14, RFC 2119, March 1997.
-- **[RFC 9110]** Fielding, R. et al., "HTTP Semantics", RFC 9110, June 2022.
-- **[BCP 47]** Phillips, A. and Davis, M., "Tags for Identifying Languages", BCP 47, September 2006.
-
+| `SFI` | iOS（iPhone / iPad） | 官方 sing-box iOS 客户端及 OneBoxM iOS 客户端均使用该标识符 |
+| `SFM` | macOS（MacBook / iMac） | 官方 sing-box macOS 客户端及 OneBox macOS 客户端均使用该标识符 |
+| `SFA` | Android（手机 / 平板） | 官方 sing-box Android 客户端及 OneBoxM Android 客户端均使用该标识符 |
+| `SFT` | Apple TV | 官方 sing-box Apple TV 客户端专用，目前暂无 OneBox(M) 版本 |
+| `SFW` | Windows | Windows 客户端专用，sing-box 官方未提供，OneBox 客户端实现支持 |
+| `SFL` | Linux | Linux 客户端专用，sing-box 官方未提供，OneBox 客户端实现支持 |
