@@ -3,6 +3,15 @@
 在家庭网络环境中，可以使用 **Mac 设备** 作为旁路由网关。  
 这样，局域网中的其他设备只需修改 **网关** 和 **子网掩码**，即可让网络流量通过 Mac 转发。  
 
+## 注意事项
+
+### 华硕路由器
+
+存在一个已知劫持DNS返回 10.0.0.1 导致旁路由不稳定。
+需要去华硕路由器进行如下操作：
+
+> 系统管理-系统设置-开启WAN中断的浏览器导页通知
+
 ---
 
 ## 配置示例
@@ -35,6 +44,8 @@
 3. 打开 **BRT** 开关后返回到主页点击 **启动** 即可
 
 <img width="320" height="570" alt="image" src="https://github.com/user-attachments/assets/70efdd50-1b65-4936-9057-604f4b819ffc" />
+
+.
 
 <img width="320" height="570" alt="image" src="https://github.com/user-attachments/assets/ccf93c9d-6c1a-499d-83e4-1d3f17b5e231" />
 
